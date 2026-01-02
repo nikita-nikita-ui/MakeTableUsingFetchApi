@@ -1,0 +1,78 @@
+/* Body background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(82, 130, 192);
+}
+
+button {
+  padding: 6px 12px;
+  background-color: #4f46e5; /* blue */
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #4338ca;
+}
+/* Center container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  margin-left:300px;
+  align-items: center;
+  align-content: center;
+  font-size: 19px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+  width: 90%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* Table headers */
+th {
+  background-color: #0a1f44; /* dark blue */
+  color: white;
+  padding: 12px;
+  border: 1px solid #333;
+}
+
+/* Table cells */
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+/* ID column (1–30) */
+td:first-child {
+  color: black;
+  font-weight: bold;
+}
+
+/* Remaining row data */
+td:not(:first-child) {
+  color: #c39bd3; /* light purple */
+}
+
+/* Alternate row color (optional soft look) */
+tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
